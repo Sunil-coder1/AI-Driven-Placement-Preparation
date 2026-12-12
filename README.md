@@ -149,6 +149,26 @@ Government College of Engineering, Bargur
 
 - GitHub: [Sunil-coder1](https://github.com/Sunil-coder1)
 
+
+## Application Screenshots
+
+### Login Page
+![Login Page](docs/screenshots/01-login.png)
+
+### Dashboard
+![Dashboard](docs/screenshots/02-dashboard.png)
+
+### Resume Analysis
+![Resume Analysis](docs/screenshots/03-resume-analysis.png)
+
+### Job Matching
+![Job Matching](docs/screenshots/04-job-matching.png)
+
+### Aptitude Assessment
+![Aptitude Assessment](docs/screenshots/05-aptitude.png)
+
+### Career Guidance
+![Career Guidance](docs/screenshots/06-career-guidance.png)
 ---
 
 *Developed as a final-year academic project focused on AI-assisted placement preparation and personalized career guidance.*
